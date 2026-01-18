@@ -12,10 +12,17 @@
 - [FEP-67ff: FEDERATION](https://codeberg.org/fediverse/fep/src/branch/main/fep/67ff/fep-67ff.md)
 - [FEB-5feb: Search indexing consent](https://codeberg.org/fediverse/fep/src/branch/main/fep/5feb/fep-5feb.md)
     _(partly: only sets flags on outgoing data, does not parse incoming flags)_
+- [FEP-c16b: Formatting MFM functions](https://codeberg.org/fediverse/fep/src/branch/main/fep/c16b/fep-c16b.md)
 - [FEP-dc88: Formatting Mathematics](https://codeberg.org/fediverse/fep/src/branch/main/fep/dc88/fep-dc88.md)
 - [FEP-f1d5: NodeInfo in Fediverse Software](https://codeberg.org/fediverse/fep/src/branch/main/fep/f1d5/fep-f1d5.md)
 - [FEP-fffd: Proxy Objects](https://codeberg.org/fediverse/fep/src/branch/main/fep/fffd/fep-fffd.md)
-- [FEP-c16b: Formatting MFM functions](https://codeberg.org/fediverse/fep/src/branch/main/fep/c16b/fep-c16b.md)
+
+### Further notes on supported FEPs
+
+#### FEP-c16b: Formatting MFM functions
+
+We set the optional extension term `htmlMfm: true` when using content type "text/x.misskeymarkdown".
+Incoming messages containing `htmlMfm: true` will not have their content re-parsed.
 
 ## ActivityPub
 
@@ -33,11 +40,6 @@ Akkoma does not perform JSON-LD processing.
 #### HTTP Signatures
 All AP S2S POST requests to Akkoma instances MUST be signed.
 Depending on instance configuration the same may be true for GET requests.
-
-### FEP-c16b: Formatting MFM functions
-
-We set the optional extension term `htmlMfm: true` when using content type "text/x.misskeymarkdown".
-Incoming messages containing `htmlMfm: true` will not have their content re-parsed.
 
 ## Nodeinfo
 
